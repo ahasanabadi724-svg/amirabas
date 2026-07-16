@@ -1,0 +1,22 @@
+{
+  "name": "amirabas-b2b-marketplace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "RTL B2B marketplace inspired by Iranian wholesale platforms with Next.js frontend and NestJS backend.",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "npm run dev:web & npm run dev:api",
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:api": "npm --workspace apps/api run start:dev",
+    "build": "npm --workspace apps/web run build && npm --workspace apps/api run build",
+    "lint": "npm --workspace apps/web run lint",
+    "start:web": "npm --workspace apps/web run start",
+    "start:api": "npm --workspace apps/api run start:prod"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
